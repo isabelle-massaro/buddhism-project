@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Paths to Awakening: Big Mind and Highest Life Condition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ink: #1a1a1a;
+            --ink-light: #4a4a4a;
+            --ink-muted: #6b6b6b;
+            --paper: #FAFAF8;
+            --paper-warm: #F5F3EE;
+            --sage: #7A8B6E;
+            --sage-light: #A8B5A0;
+            --slate: #3D5A73;
+            --slate-light: #5B7A94;
+            --accent-zen: #4A6670;
+            --accent-soka: #8B6B4A;
+            --border: #e0ded8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.7;
+            font-size: 17px;
+            font-weight: 400;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            font-weight: 500;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: clamp(1.6rem, 3vw, 2.2rem);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        p {
+            margin-bottom: 1.25rem;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            background: var(--paper-warm);
+            border-bottom: 1px solid var(--border);
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+
+        header .overline {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--ink-muted);
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+
+        header h1 {
+            color: var(--ink);
+            margin-bottom: 20px;
+        }
+
+        header .subtitle {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--ink-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Navigation */
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 0;
+            background: white;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-tab {
+            padding: 18px 32px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--ink-muted);
+            background: none;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-tab:hover {
+            color: var(--ink);
+        }
+
+        .nav-tab.active {
+            color: var(--slate);
+        }
+
+        .nav-tab.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--slate);
+        }
+
+        /* Sections */
+        .section {
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Introduction Section */
+        .intro-section {
+            padding: 80px 0;
+        }
+
+        .intro-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .intro-text {
+            padding-right: 20px;
+        }
+
+        .intro-text .lead {
+            font-size: 1.2rem;
+            color: var(--ink-light);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .key-question {
+            background: var(--paper-warm);
+            border-left: 3px solid var(--sage);
+            padding: 24px 28px;
+            margin: 30px 0;
+        }
+
+        .key-question p {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.25rem;
+            font-style: italic;
+            color: var(--ink-light);
+            margin: 0;
+        }
+
+        .tradition-preview {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .tradition-card {
+            background: white;
+            border: 1px solid var(--border);
+            padding: 28px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tradition-card:hover {
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            transform: translateY(-2px);
+        }
+
+        .tradition-card.zen {
+            border-left: 4px solid var(--accent-zen);
+        }
+
+        .tradition-card.soka {
+            border-left: 4px solid var(--accent-soka);
+        }
+
+        .tradition-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .tradition-card .tradition-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--ink-muted);
+            margin-bottom: 12px;
+        }
+
+        .tradition-card p {
+            font-size: 0.95rem;
+            color: var(--ink-light);
+            margin: 0;
+        }
+
+        /* Concept Sections */
+        .concept-section {
+            padding: 80px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .concept-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .concept-header .tradition-badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            padding: 6px 16px;
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+
+        .concept-header .tradition-badge.zen {
+            background: var(--accent-zen);
+            color: white;
+        }
+
+        .concept-header .tradition-badge.soka {
+            background: var(--accent-soka);
+            color: white;
+        }
+
+        .concept-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .concept-main {
+            padding-right: 30px;
+        }
+
+        .concept-sidebar {
+            background: var(--paper-warm);
+            padding: 30px;
+            border: 1px solid var(--border);
+            height: fit-content;
+        }
+
+        /* Key Concepts */
+        .key-concepts {
+            margin: 40px 0;
+        }
+
+        .key-concept {
+            border-bottom: 1px solid var(--border);
+            padding: 20px 0;
+        }
+
+        .key-concept:last-child {
+            border-bottom: none;
+        }
+
+        .key-concept-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .key-concept h4 {
+            font-family: 'Source Sans Pro', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .key-concept .toggle {
+            width: 24px;
+            height: 24px;
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--ink-muted);
+            transition: all 0.3s ease;
+        }
+
+        .key-concept.open .toggle {
+            transform: rotate(45deg);
+        }
+
+        .key-concept-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .key-concept.open .key-concept-content {
+            max-height: 500px;
+        }
+
+        .key-concept-content p {
+            padding-top: 16px;
+            font-size: 0.95rem;
+            color: var(--ink-light);
+        }
+
+        /* Blockquote */
+        blockquote {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--ink-light);
+            border-left: 3px solid var(--sage);
+            padding-left: 24px;
+            margin: 30px 0;
+        }
+
+        blockquote cite {
+            display: block;
+            font-size: 0.9rem;
+            font-style: normal;
+            color: var(--ink-muted);
+            margin-top: 12px;
+        }
+
+        /* Practice Box */
+        .practice-box {
+            background: white;
+            border: 1px solid var(--border);
+            padding: 24px;
+            margin-top: 24px;
+        }
+
+        .practice-box h4 {
+            font-family: 'Source Sans Pro', sans-serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--ink-muted);
+            margin-bottom: 12px;
+        }
+
+        .practice-box p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        /* Comparison Section */
+        .comparison-section {
+            padding: 80px 0;
+            background: var(--paper-warm);
+        }
+
+        .comparison-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .comparison-table {
+            background: white;
+            border: 1px solid var(--border);
+            overflow: hidden;
+        }
+
+        .comparison-row {
+            display: grid;
+            grid-template-columns: 200px 1fr 1fr;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .comparison-row:last-child {
+            border-bottom: none;
+        }
+
+        .comparison-row.header {
+            background: var(--ink);
+            color: white;
+        }
+
+        .comparison-cell {
+            padding: 20px 24px;
+            border-right: 1px solid var(--border);
+        }
+
+        .comparison-cell:last-child {
+            border-right: none;
+        }
+
+        .comparison-row.header .comparison-cell {
+            border-right-color: rgba(255,255,255,0.2);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .comparison-cell.dimension {
+            background: var(--paper-warm);
+            font-weight: 600;
+            color: var(--ink-light);
+            font-size: 0.9rem;
+        }
+
+        .comparison-cell p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        /* Interactive Comparison */
+        .interactive-comparison {
+            margin-top: 50px;
+        }
+
+        .comparison-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 0;
+            margin-bottom: 30px;
+        }
+
+        .comparison-toggle button {
+            padding: 14px 28px;
+            font-family: 'Source Sans Pro', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border: 1px solid var(--border);
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .comparison-toggle button:first-child {
+            border-right: none;
+        }
+
+        .comparison-toggle button.active {
+            background: var(--slate);
+            border-color: var(--slate);
+            color: white;
+        }
+
+        .comparison-detail {
+            display: none;
+            background: white;
+            border: 1px solid var(--border);
+            padding: 40px;
+        }
+
+        .comparison-detail.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .comparison-detail h3 {
+            color: var(--slate);
+            margin-bottom: 20px;
+        }
+
+        /* Visual Diagram */
+        .visual-diagram {
+            margin: 50px 0;
+            padding: 40px;
+            background: white;
+            border: 1px solid var(--border);
+        }
+
+        .diagram-title {
+            text-align: center;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--ink-muted);
+            margin-bottom: 30px;
+        }
+
+        .diagram-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .diagram-pole {
+            text-align: center;
+            flex: 1;
+        }
+
+        .diagram-pole h4 {
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+
+        .diagram-pole .keywords {
+            font-size: 0.85rem;
+            color: var(--ink-muted);
+        }
+
+        .diagram-spectrum {
+            flex: 2;
+            height: 8px;
+            background: linear-gradient(to right, var(--accent-zen), var(--accent-soka));
+            border-radius: 4px;
+            margin: 0 30px;
+            position: relative;
+        }
+
+        .diagram-spectrum::before,
+        .diagram-spectrum::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            transform: translateY(-50%);
+        }
+
+        .diagram-spectrum::before {
+            left: -8px;
+            background: var(--accent-zen);
+        }
+
+        .diagram-spectrum::after {
+            right: -8px;
+            background: var(--accent-soka);
+        }
+
+        /* Sources Section */
+        .sources-section {
+            padding: 60px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .sources-section h2 {
+            font-size: 1.3rem;
+            margin-bottom: 24px;
+        }
+
+        .source-item {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            gap: 16px;
+        }
+
+        .source-item:last-child {
+            border-bottom: none;
+        }
+
+        .source-number {
+            font-weight: 600;
+            color: var(--ink-muted);
+            font-size: 0.9rem;
+        }
+
+        .source-text {
+            font-size: 0.95rem;
+            color: var(--ink-light);
+        }
+
+        .source-text em {
+            font-style: italic;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--ink);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            opacity: 0.7;
+            margin: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .intro-content,
+            .concept-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .concept-main {
+                padding-right: 0;
+            }
+
+            .comparison-row {
+                grid-template-columns: 1fr;
+            }
+
+            .comparison-row.header {
+                display: none;
+            }
+
+            .comparison-cell {
+                border-right: none;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .comparison-cell.dimension {
+                background: var(--ink);
+                color: white;
+            }
+
+            .diagram-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .diagram-spectrum {
+                width: 100%;
+                margin: 20px 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .nav-tab {
+                padding: 14px 16px;
+                font-size: 0.8rem;
+            }
+
+            header {
+                padding: 50px 0 40px;
+            }
+
+            .concept-section,
+            .comparison-section {
+                padding: 50px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <p class="overline">Buddhism in America</p>
+            <h1>Two Paths to Awakening</h1>
+            <p class="subtitle">A look at Suzuki Roshi's "Big Mind" and Soka Gakkai's "Highest Life Condition"</p>
+        </div>
+    </header>
+
+    <nav class="nav-tabs">
+        <button class="nav-tab active" data-section="intro">Introduction</button>
+        <button class="nav-tab" data-section="bigmind">Big Mind</button>
+        <button class="nav-tab" data-section="lifeforce">Highest Life Condition</button>
+        <button class="nav-tab" data-section="comparison">Comparison</button>
+    </nav>
+
+    <!-- Introduction Section -->
+    <section class="section active" id="intro">
+        <div class="intro-section">
+            <div class="container">
+                <div class="intro-content">
+                    <div class="intro-text">
+                        <p class="lead">Two major Buddhist movements in America have pretty different ideas about what it means to wake up. They both come from Mahayana Buddhism, but they take very different approaches to awakening, how to get there, and what it looks like in everyday life.</p>
+                        
+                        <p>Shunryu Suzuki Roshi started the San Francisco Zen Center and taught about "Big Mind," a limitless awareness that is already inside each of us. You access it through quiet, seated meditation. His teachings are all about letting go, accepting change, and finding freedom when the ego dissolves.</p>
+                        
+                        <p>Soka Gakkai International, a lay Buddhist movement based in Nichiren Buddhism, sees things differently. The "Highest Life Condition" is not about emptiness but about maximum vitality. You access it through chanting, not silent meditation. Where Zen talks about wisdom and emptiness, Soka Gakkai talks about power and transformation.</p>
+
+                        <div class="key-question">
+                            <p>Both traditions promise liberation. But what are we being liberated from? And what are we being liberated into?</p>
+                        </div>
+                    </div>
+
+                    <div class="tradition-preview">
+                        <div class="tradition-card zen" onclick="goToSection('bigmind')">
+                            <p class="tradition-label">Zen Buddhism</p>
+                            <h3>Big Mind</h3>
+                            <p>Limitless awareness beyond the ego, found through zazen. Freedom comes from embracing impermanence and letting go of the fixed self.</p>
+                        </div>
+
+                        <div class="tradition-card soka" onclick="goToSection('lifeforce')">
+                            <p class="tradition-label">Soka Gakkai</p>
+                            <h3>Highest Life Condition</h3>
+                            <p>Practical, real-world power accessed through chanting. Unshakeable happiness and concrete life benefits by activating your Buddha nature.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Big Mind Section -->
+    <section class="section" id="bigmind">
+        <div class="concept-section">
+            <div class="container">
+                <div class="concept-header">
+                    <span class="tradition-badge zen">Zen Buddhism</span>
+                    <h2>Big Mind: Limitless Awareness Beyond Ego</h2>
+                </div>
+
+                <div class="concept-grid">
+                    <div class="concept-main">
+                        <p>Shunryu Suzuki Roshi was a Soto Zen master who founded the San Francisco Zen Center in 1962. For him, awakening is not something you achieve but something you uncover. "Big Mind," or "original mind," is awareness that exists before and beyond what the ego creates. It is not a special state you have to reach. It is your fundamental nature, just temporarily hidden by your usual thought patterns and attachments.</p>
+
+                        <blockquote>
+                            "In the beginner's mind there are many possibilities, but in the expert's there are few."
+                            <cite>Shunryu Suzuki, Zen Mind, Beginner's Mind</cite>
+                        </blockquote>
+
+                        <p>This famous line gets at what Big Mind is all about: an openness that is not weighed down by preconceptions. "Beginner's mind" is not naive ignorance. It is a quality of awareness that stays fresh, curious, and not stuck on fixed views. It is Big Mind showing up in everyday life.</p>
+
+                        <h3>The Swinging Door</h3>
+                        <p>Suzuki Roshi used the metaphor of a "swinging door" to describe how Big Mind relates to ordinary experience. When you breathe, air passes in and out, but the door (awareness) just swings. There is no fixed "self" doing the breathing. Just the continuous movement of life. Freedom is not about escaping this movement. It is about fully participating in it.</p>
+
+                        <blockquote>
+                            "When we inhale, the air comes into the inner world. When we exhale, the air goes out to the outer world. The inner world is limitless, and the outer world is also limitless. We say 'inner world' or 'outer world,' but actually there is just one whole world."
+                            <cite>Shunryu Suzuki, Zen Mind, Beginner's Mind</cite>
+                        </blockquote>
+
+                        <p>This non-dualistic view dissolves the line between meditation and daily life, sacred and mundane. Big Mind does not reject ordinary experience. It includes it completely. Washing dishes, walking, eating: each activity becomes an expression of awakened awareness when you do it with full presence.</p>
+
+                        <div class="key-concepts">
+                            <div class="key-concept">
+                                <div class="key-concept-header" onclick="toggleConcept(this)">
+                                    <h4>Already Present, Not Achieved</h4>
+                                    <span class="toggle">+</span>
+                                </div>
+                                <div class="key-concept-content">
+                                    <p>Unlike goals that need effort, Big Mind is recognized rather than produced. Zazen is not a technique for manufacturing enlightenment. It is a way of noticing what has always been the case. That is why Suzuki often talked about "just sitting" (shikantaza): not sitting to become enlightened, but sitting as the expression of Buddha nature that is already there.</p>
+                                </div>
+                            </div>
+
+                            <div class="key-concept">
+                                <div class="key-concept-header" onclick="toggleConcept(this)">
+                                    <h4>Non-Dualistic Awareness</h4>
+                                    <span class="toggle">+</span>
+                                </div>
+                                <div class="key-concept-content">
+                                    <p>Big Mind goes beyond the usual categories of subject and object, self and other, inside and outside. In Suzuki's teaching, these distinctions are not illusions to reject but relative truths to hold lightly. The practitioner does not destroy the ego but sees through its claim to be a fixed, independent thing.</p>
+                                </div>
+                            </div>
+
+                            <div class="key-concept">
+                                <div class="key-concept-header" onclick="toggleConcept(this)">
+                                    <h4>Freedom in Impermanence</h4>
+                                    <span class="toggle">+</span>
+                                </div>
+                                <div class="key-concept-content">
+                                    <p>The swinging door metaphor shows a distinctive understanding of freedom. Rather than escaping change, you find liberation by fully accepting it. The door swings endlessly, never fixed in one position. This is not giving up but waking up: recognizing that clinging to permanence causes suffering, while embracing flow opens into spaciousness.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="concept-sidebar">
+                        <h3>The Practice: Zazen</h3>
+                        <p>Big Mind is discovered through zazen, seated meditation in the Zen tradition. You sit in a stable posture, pay attention to your breath, and let thoughts come and go without grabbing onto them. The point is not to achieve a special state but to embody awakened awareness in the middle of ordinary experience.</p>
+
+                        <div class="practice-box">
+                            <h4>Method</h4>
+                            <p>Seated meditation with attention to posture and breath. Thoughts are neither pushed away nor followed. The emphasis is on "just sitting" without a goal or expectation.</p>
+                        </div>
+
+                        <div class="practice-box">
+                            <h4>Orientation</h4>
+                            <p>Wisdom through letting go. Emptiness as the ground of experience. Accepting impermanence as the key to freedom.</p>
+                        </div>
+
+                        <div class="practice-box">
+                            <h4>Key Text</h4>
+                            <p><em>Zen Mind, Beginner's Mind</em> (1970), a collection of Suzuki Roshi's talks that became one of the most influential books on Zen in the West.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highest Life Condition Section -->
+    <section class="section" id="lifeforce">
+        <div class="concept-section">
+            <div class="container">
+                <div class="concept-header">
+                    <span class="tradition-badge soka">Soka Gakkai</span>
+                    <h2>Highest Life Condition: Practical Power and Transformation</h2>
+                </div>
+
+                <div class="concept-grid">
+                    <div class="concept-main">
+                        <p>Soka Gakkai International is a lay Buddhist movement with roots in Nichiren Buddhism, and it offers a really different vision of awakening. Where Zen emphasizes stillness and emptiness, Soka Gakkai emphasizes vitality and empowerment. The "Highest Life Condition" (Buddhahood) is not a state of dissolution but of maximum flourishing: unshakeable happiness, boundless life force, and the ability to transform any situation.</p>
+
+                        <p>As Jacci Thompson-Dodd explains in her analysis of Soka Gakkai practice, chanting is not just recitation. It is a technology of transformation. Practitioners access inner resources that produce real effects in daily life: better health, stronger relationships, professional success, and inner peace. This is Buddhism focused on this-world benefits, not otherworldly escape.</p>
+
+                        <blockquote>
+                            "Chanting is not magic. It is a way to focus the mind and build inner strength. People chant for clarity before hard decisions, for courage during challenges, for gratitude."
+                            <cite>Jacci Thompson-Dodd, "Soka Gakkai and the Power of Chanting"</cite>
+                        </blockquote>
+
+                        <h3>Nam-myoho-renge-kyo</h3>
+                        <p>The main practice in Soka Gakkai is chanting "Nam-myoho-renge-kyo," a phrase expressing devotion to the Lotus Sutra. Unlike zazen, which builds stillness and openness, chanting is active and energetic. Voice, body, and mind all work together in a practice designed to activate Buddha nature and generate life force.</p>
+
+                        <p>The phrase itself is understood as a formula for awakening. "Nam" means devotion; "myoho" refers to the mystic law of cause and effect; "renge" (lotus flower) represents the simultaneity of cause and effect; "kyo" means teaching or sutra. To chant these words is to align yourself with the fundamental rhythm of the universe.</p>
+
+                        <div class="key-concepts">
+                            <div class="key-concept">
+                                <div class="key-concept-header" onclick="toggleConcept(this)">
+                                    <h4>This-Worldly Transformation</h4>
+                                    <span class="toggle">+</span>
+                                </div>
+                                <div class="key-concept-content">
+                                    <p>Unlike traditions that locate liberation beyond ordinary life, Soka Gakkai insists that awakening shows up in concrete circumstances. Better finances, healed relationships, career advancement: these are not distractions from spiritual life but evidence that it is working. The Highest Life Condition does not transcend problems. It empowers you to transform them.</p>
+                                </div>
+                            </div>
+
+                            <div class="key-concept">
+                                <div class="key-concept-header" onclick="toggleConcept(this)">
+                                    <h4>Indestructible Happiness</h4>
+                                    <span class="toggle">+</span>
+                                </div>
+                                <div class="key-concept-content">
+                                    <p>The Highest Life Condition is marked by a happiness that external circumstances cannot destroy. This is not the absence of difficulty but a fundamental orientation that persists through difficulty. The practitioner develops inner resources that let them face any challenge with confidence and resilience.</p>
+                                </div>
+                            </div>
+
+                            <div class="key-concept">
+                                <div class="key-concept-header" onclick="toggleConcept(this)">
+                                    <h4>Community and Collective Practice</h4>
+                                    <span class="toggle">+</span>
+                                </div>
+                                <div class="key-concept-content">
+                                    <p>While zazen can be practiced alone, Soka Gakkai puts a lot of emphasis on group chanting and community support. Members gather in small groups (zadankai) to chant together, share experiences, and encourage one another. The sangha (community) is not just nice to have. It is essential to the path. Transformation happens in relationship.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="concept-sidebar">
+                        <h3>The Practice: Chanting</h3>
+                        <p>The Highest Life Condition is accessed through the energetic recitation of Nam-myoho-renge-kyo. Unlike silent meditation, chanting involves the whole body: voice, breath, and posture. The practice is done daily, often morning and evening, in front of a Gohonzon (sacred scroll).</p>
+
+                        <div class="practice-box">
+                            <h4>Method</h4>
+                            <p>Vocal recitation of Nam-myoho-renge-kyo, typically seated before a Gohonzon. The chant is repeated continuously, sometimes for extended periods, with focused intention.</p>
+                        </div>
+
+                        <div class="practice-box">
+                            <h4>Orientation</h4>
+                            <p>Power through activation. Vitality as the expression of awakening. Transformation of circumstances as evidence that practice is working.</p>
+                        </div>
+
+                        <div class="practice-box">
+                            <h4>Community</h4>
+                            <p>Regular group meetings (zadankai) for collective chanting, study, and mutual encouragement. The community provides accountability and support for daily practice.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="section" id="comparison">
+        <div class="comparison-section">
+            <div class="container">
+                <div class="comparison-header">
+                    <h2>Comparative Analysis</h2>
+                    <p>Two paths, two visions of human flourishing</p>
+                </div>
+
+                <div class="comparison-table">
+                    <div class="comparison-row header">
+                        <div class="comparison-cell">Dimension</div>
+                        <div class="comparison-cell">Big Mind (Zen)</div>
+                        <div class="comparison-cell">Highest Life Condition (Soka Gakkai)</div>
+                    </div>
+
+                    <div class="comparison-row">
+                        <div class="comparison-cell dimension">Core Metaphor</div>
+                        <div class="comparison-cell"><p>Swinging door: freedom in flow, openness to change</p></div>
+                        <div class="comparison-cell"><p>Life force: inner power that transforms circumstances</p></div>
+                    </div>
+
+                    <div class="comparison-row">
+                        <div class="comparison-cell dimension">Primary Practice</div>
+                        <div class="comparison-cell"><p>Zazen (seated meditation): silent, still, receptive</p></div>
+                        <div class="comparison-cell"><p>Chanting: vocal, active, energetic</p></div>
+                    </div>
+
+                    <div class="comparison-row">
+                        <div class="comparison-cell dimension">Orientation</div>
+                        <div class="comparison-cell"><p>Emptiness and wisdom. Letting go of attachments and fixed views.</p></div>
+                        <div class="comparison-cell"><p>Power and transformation. Activating inner resources for concrete change.</p></div>
+                    </div>
+
+                    <div class="comparison-row">
+                        <div class="comparison-cell dimension">Relationship to Ego</div>
+                        <div class="comparison-cell"><p>See through the ego's claim to permanence. Dissolve the fixed self-concept.</p></div>
+                        <div class="comparison-cell"><p>Empower the self to overcome obstacles. Strengthen inner resolve.</p></div>
+                    </div>
+
+                    <div class="comparison-row">
+                        <div class="comparison-cell dimension">View of Benefits</div>
+                        <div class="comparison-cell"><p>Freedom from attachment to outcomes. Peace in accepting what is.</p></div>
+                        <div class="comparison-cell"><p>Concrete life benefits: health, relationships, success, happiness.</p></div>
+                    </div>
+
+                    <div class="comparison-row">
+                        <div class="comparison-cell dimension">Role of Community</div>
+                        <div class="comparison-cell"><p>Supportive but not essential. Individual practice emphasized.</p></div>
+                        <div class="comparison-cell"><p>Central to practice. Group chanting and mutual encouragement.</p></div>
+                    </div>
+                </div>
+
+                <div class="visual-diagram">
+                    <p class="diagram-title">Spectrum of Emphasis</p>
+                    <div class="diagram-container">
+                        <div class="diagram-pole">
+                            <h4>Big Mind</h4>
+                            <p class="keywords">Emptiness, Stillness, Wisdom, Letting Go</p>
+                        </div>
+                        <div class="diagram-spectrum"></div>
+                        <div class="diagram-pole">
+                            <h4>Highest Life Condition</h4>
+                            <p class="keywords">Power, Vitality, Transformation, Activation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="interactive-comparison">
+                    <div class="comparison-toggle">
+                        <button class="active" onclick="showDetail('convergence', this)">Points of Convergence</button>
+                        <button onclick="showDetail('divergence', this)">Points of Divergence</button>
+                    </div>
+
+                    <div class="comparison-detail active" id="convergence">
+                        <h3>Where These Traditions Meet</h3>
+                        <p>Despite their differences, both traditions share essential Mahayana commitments. Both say that awakening is available to everyone, not just monks or spiritual elites. Both insist that practice transforms daily life, not just what happens on the meditation cushion. Both came to America partly through the efforts of Japanese teachers trying to make Buddhism accessible to Western audiences.</p>
+                        <p>Maybe most importantly, both traditions reject the idea that spiritual life and ordinary life are separate. For Suzuki Roshi, washing dishes with full attention is zazen. For Soka Gakkai practitioners, chanting to get through a work challenge is Buddhist practice. Neither tradition accepts a wall between sacred and secular.</p>
+                    </div>
+
+                    <div class="comparison-detail" id="divergence">
+                        <h3>Where These Traditions Differ</h3>
+                        <p>The differences are not just surface-level. They reflect distinct visions of what it means to flourish. Zen finds freedom in letting go; Soka Gakkai finds it in activation. Zen cultivates receptivity; Soka Gakkai cultivates agency. Zen talks about emptiness (sunyata) as the ground of experience; Soka Gakkai talks about Buddha nature as an inexhaustible source of life force.</p>
+                        <p>These differences show up in how the practices feel. Zazen is quiet, individual, and inward-turning. Chanting is loud, communal, and outward-directed. Someone practicing zazen learns to sit with discomfort; someone practicing chanting learns to transform it. Both paths lead to liberation, but what that liberation looks like is pretty different.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sources-section">
+            <div class="container">
+                <h2>Sources</h2>
+                
+                <div class="source-item">
+                    <span class="source-number">1</span>
+                    <p class="source-text">Suzuki, Shunryu. <em>Zen Mind, Beginner's Mind</em>. Weatherhill, 1970.</p>
+                </div>
+                
+                <div class="source-item">
+                    <span class="source-number">2</span>
+                    <p class="source-text">Thompson-Dodd, Jacci. "Soka Gakkai and the Power of Chanting."</p>
+                </div>
+                
+                <div class="source-item">
+                    <span class="source-number">3</span>
+                    <p class="source-text">Seager, Richard Hughes. <em>Buddhism in America</em>. Columbia University Press.</p>
+                </div>
+
+                <div class="source-item">
+                    <span class="source-number">4</span>
+                    <p class="source-text">Hsu, Funie. "We've Been Here All Along."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Buddhism in America: A Comparative Study</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation
+        document.querySelectorAll('.nav-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                const sectionId = tab.dataset.section;
+                goToSection(sectionId);
+            });
+        });
+
+        function goToSection(sectionId) {
+            // Update tabs
+            document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+            document.querySelector(`.nav-tab[data-section="${sectionId}"]`).classList.add('active');
+
+            // Update sections
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Key concept toggles
+        function toggleConcept(header) {
+            const concept = header.parentElement;
+            concept.classList.toggle('open');
+        }
+
+        // Comparison detail toggle
+        function showDetail(detailId, button) {
+            // Update buttons
+            document.querySelectorAll('.comparison-toggle button').forEach(b => b.classList.remove('active'));
+            button.classList.add('active');
+
+            // Update details
+            document.querySelectorAll('.comparison-detail').forEach(d => d.classList.remove('active'));
+            document.getElementById(detailId).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
